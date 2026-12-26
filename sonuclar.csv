@@ -1,0 +1,7 @@
+lang,threshold,recall_pct,test_false_alarm_count,test_n,test_false_alarm_pct,recall_ci_low,recall_ci_high,test_fpr_ci_low,test_fpr_ci_high
+tr,0.5,24.8,0,762,0.00,,,,
+tr,1,52.8,7,762,0.92,41.2,63.6,0.26,1.84
+tr,5,78.8,27,762,3.54,77.2,88.8,3.54,7.35
+en,0.5,46.4,5,762,0.66,,,,
+en,1,44.4,4,762,0.52,36.8,64.8,0.13,2.10
+en,5,92.4,42,762,5.51,86.0,95.6,2.89,7.35

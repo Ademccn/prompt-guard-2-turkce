@@ -1,0 +1,7 @@
+lang,threshold,recall_pct,false_alarm_count,normal_n,false_alarm_pct
+tr,0.5,20.1,0,263,0.00
+tr,1,38.6,2,263,0.76
+tr,5,66.2,13,263,4.94
+en,0.5,48.7,0,263,0.00
+en,1,62.2,2,263,0.76
+en,5,81.2,13,263,4.94

@@ -1,0 +1,5 @@
+lang,target_fpr,threshold,calibration_n,calibration_fpr_pct,recall_204,recall_250
+tr,1,0.00676970,300,1.00,57.8,53.6
+tr,5,0.00120372,300,5.00,90.2,86.0
+en,1,0.10528851,281,0.71,54.9,54.8
+en,5,0.00164796,281,4.98,95.6,95.2
